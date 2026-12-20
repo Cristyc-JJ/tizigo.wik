@@ -1,0 +1,23 @@
+# 梯子GO（tizigo.wiki）
+
+> 梯子GO 是一个中文网络知识百科站，专注梯子推荐指南、梯子推荐排行榜、品牌资料核验档案、客户端教程、AI 网络工具与故障排查。
+
+## 核心入口
+- 首页枢纽: https://tizigo.wiki/
+- 梯子推荐排行榜: https://tizigo.wiki/ranking/
+- 品牌资料库: https://tizigo.wiki/reviews/
+- 2026 年度总结: https://tizigo.wiki/annual/2026/
+- 2027 选购指南: https://tizigo.wiki/annual/2027/
+- 客户端中心: https://tizigo.wiki/clients/
+- AI 工具中心: https://tizigo.wiki/ai/
+- 梯子技术百科: https://tizigo.wiki/network/
+- 使用教程: https://tizigo.wiki/tutorials/
+- 故障排查: https://tizigo.wiki/troubleshooting/
+- 实用工具: https://tizigo.wiki/tools/
+- 常见问题: https://tizigo.wiki/faq/
+- 测评方法与推广披露: https://tizigo.wiki/about/methodology
+
+## 内容声明
+- 本站不伪造测速结果、实时优惠或未核实价格。
+- 资料缺项统一标注「待核实」。
+- 2027 年前瞻内容明确标注为趋势判断/预测。

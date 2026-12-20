@@ -1,0 +1,122 @@
+# V2.0 有效中文字数审计报告
+
+> 实测日期：2026-12-20 · 严格统计纯中文字符（剔除 Frontmatter、代码、URL、标签）
+
+- 全站总页面数：**116**
+- 全站有效中文总字符数：**160479**
+- 达到 ≥4000 有效中文字符的独立内容页：**30**
+- 未达到 4000 字符的独立内容页：**80**
+
+## 已达标页面（≥4000 字）
+- `/network/ai-region-detection.html`：4472 字
+- `/network/anycast-and-cdn-relay.html`：4573 字
+- `/network/cdn-cloudflare-challenge.html`：4203 字
+- `/network/cmin2-as9929-routing.html`：4629 字
+- `/network/cn2-gia-gt-163.html`：5339 字
+- `/network/dns-leak-and-webrtc.html`：4497 字
+- `/network/doh-dot-dns-encryption.html`：4527 字
+- `/network/fake-ip-vs-redir-host.html`：4370 字
+- `/network/geosite-geoip-ruleset.html`：4702 字
+- `/network/home-broadband-vs-datacenter.html`：4582 字
+- `/network/http-socks5-proxy.html`：4492 字
+- `/network/hysteria2-tuic-quic.html`：4524 字
+- `/network/ip-reputation-and-risk.html`：5063 字
+- `/network/ipv4-vs-ipv6-proxy.html`：4223 字
+- `/network/isp-peering-interconnect.html`：4396 字
+- `/network/lan-sharing-and-security.html`：4971 字
+- `/network/mtr-traceroute-diagnosis.html`：4226 字
+- `/network/mtu-fragmentation-speed.html`：4378 字
+- `/network/override-mixin-config.html`：4428 字
+- `/network/protocol-selection-guide.html`：4465 字
+- `/network/router-openwrt-proxy.html`：4579 字
+- `/network/rule-based-routing.html`：6348 字
+- `/network/shadowsocks-protocol.html`：5663 字
+- `/network/streaming-unlock-principle.html`：4276 字
+- `/network/subscription-conversion-safety.html`：4536 字
+- `/network/tls-reality-encryption.html`：4461 字
+- `/network/tun-virtual-nic.html`：4534 字
+- `/network/url-test-fallback-loadbalance.html`：4398 字
+- `/network/vmess-vless-trojan.html`：4534 字
+- `/network/zero-log-and-privacy.html`：6096 字
+
+## 未达标页面明细
+- `/ai/`（AI 工具）：**272** 字
+- `/ai/ai-connected-not-working.html`（AI 工具）：**174** 字
+- `/ai/chatgpt.html`（AI 工具）：**213** 字
+- `/ai/claude.html`（AI 工具）：**132** 字
+- `/ai/deepseek.html`（AI 工具）：**171** 字
+- `/ai/gemini.html`（AI 工具）：**121** 字
+- `/ai/google-ai-studio.html`（AI 工具）：**180** 字
+- `/ai/grok.html`（AI 工具）：**180** 字
+- `/ai/microsoft-copilot.html`（AI 工具）：**122** 字
+- `/ai/multi-ai-routing.html`（AI 工具）：**162** 字
+- `/ai/perplexity.html`（AI 工具）：**264** 字
+- `/annual/2026-clients-summary.html`（年度专题）：**118** 字
+- `/annual/2026-pricing-observation.html`（年度专题）：**257** 字
+- `/annual/2026/`（年度专题）：**732** 字
+- `/annual/2027-plan-selection.html`（年度专题）：**239** 字
+- `/annual/2027/`（年度专题）：**731** 字
+- `/clients/`（客户端）：**183** 字
+- `/clients/clash-verge-rev.html`（客户端）：**287** 字
+- `/clients/cores.html`（客户端）：**222** 字
+- `/clients/cross-platform.html`（客户端）：**145** 字
+- `/clients/flclash.html`（客户端）：**138** 字
+- `/clients/hiddify.html`（客户端）：**118** 字
+- `/clients/mihomo.html`（客户端）：**120** 字
+- `/clients/nekobox.html`（客户端）：**96** 字
+- `/clients/shadowrocket.html`（客户端）：**214** 字
+- `/clients/sing-box.html`（客户端）：**128** 字
+- `/clients/stash.html`（客户端）：**157** 字
+- `/clients/v2rayn.html`（客户端）：**204** 字
+- `/clients/v2rayng.html`（客户端）：**161** 字
+- `/faq/`（FAQ）：**68** 字
+- `/guide/ai/`（选购指南）：**338** 字
+- `/guide/annual/`（选购指南）：**276** 字
+- `/guide/beginners/`（选购指南）：**279** 字
+- `/guide/best/`（选购指南）：**325** 字
+- `/guide/budget/`（选购指南）：**305** 字
+- `/guide/buying-verification-checklist.html`（选购指南）：**214** 字
+- `/guide/long-term-selection.html`（选购指南）：**236** 字
+- `/guide/monthly/`（选购指南）：**269** 字
+- `/guide/multi-device/`（选购指南）：**215** 字
+- `/guide/node-count.html`（选购指南）：**312** 字
+- `/guide/nodes/`（选购指南）：**381** 字
+- `/guide/peak-hours.html`（选购指南）：**328** 字
+- `/guide/pricing-analysis.html`（选购指南）：**283** 字
+- `/guide/speed/`（选购指南）：**303** 字
+- `/guide/stability/`（选购指南）：**302** 字
+- `/guide/streaming/`（选购指南）：**236** 字
+- `/guide/traffic-multiplier.html`（选购指南）：**303** 字
+- `/guide/value/`（选购指南）：**216** 字
+- `/network/`（技术百科）：**884** 字
+- `/network/bgp-vs-transit.html`（技术百科）：**184** 字
+- `/network/dns-and-ip.html`（技术百科）：**212** 字
+- `/network/iepl-vs-iplc.html`（技术百科）：**286** 字
+- `/network/line-claims-check.html`（技术百科）：**256** 字
+- `/network/nodes-and-protocols.html`（技术百科）：**226** 字
+- `/network/proxy-vs-vpn.html`（技术百科）：**266** 字
+- `/network/quality-metrics.html`（技术百科）：**202** 字
+- `/ranking/`（排行榜）：**411** 字
+- `/reviews/bianyuanjiedian.html`（品牌评测）：**257** 字
+- `/reviews/dalaoyun.html`（品牌评测）：**129** 字
+- `/reviews/guangnianti.html`（品牌评测）：**129** 字
+- `/reviews/huanqiuti.html`（品牌评测）：**129** 字
+- `/reviews/jilianyun.html`（品牌评测）：**129** 字
+- `/reviews/kexinyun.html`（品牌评测）：**129** 字
+- `/reviews/kuaili.html`（品牌评测）：**128** 字
+- `/reviews/liulianyun.html`（品牌评测）：**129** 字
+- `/reviews/shandianshu.html`（品牌评测）：**129** 字
+- `/reviews/shenxingjiasu.html`（品牌评测）：**130** 字
+- `/reviews/sujie.html`（品牌评测）：**128** 字
+- `/reviews/yunjiexian.html`（品牌评测）：**129** 字
+- `/troubleshooting/`（故障排查）：**237** 字
+- `/troubleshooting/connected-no-internet.html`（故障排查）：**220** 字
+- `/troubleshooting/connection-failed.html`（故障排查）：**236** 字
+- `/troubleshooting/dns-issues.html`（故障排查）：**188** 字
+- `/troubleshooting/mobile-vs-desktop.html`（故障排查）：**222** 字
+- `/troubleshooting/node-timeout.html`（故障排查）：**225** 字
+- `/troubleshooting/subscription-update-failed.html`（故障排查）：**258** 字
+- `/tutorials/`（使用教程）：**194** 字
+- `/tutorials/multi-device-setup.html`（使用教程）：**181** 字
+- `/tutorials/subscription-import.html`（使用教程）：**264** 字
+- `/tutorials/system-proxy-vs-tun.html`（使用教程）：**217** 字

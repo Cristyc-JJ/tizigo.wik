@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F8F7F4"/>
+  <rect x="44" y="44" width="1112" height="542" rx="18" fill="#FFFFFF" stroke="#E9E6E0" stroke-width="2"/>
+  <rect x="96" y="108" width="84" height="84" rx="18" fill="#333333"/>
+  <path d="M121 174V126M155 174V126" stroke="#F8F7F4" stroke-width="7" stroke-linecap="round"/>
+  <path d="M121 136H155M121 150H155M121 164H142" stroke="#E8E5DF" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="155" cy="164" r="6" fill="#B5A58C"/>
+  <text x="206" y="150" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#333333">梯子GO</text>
+  <text x="206" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#92908A">tizigo.wiki · Champagne Editorial</text>
+  <text x="96" y="295" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="52" font-weight="700" fill="#333333">2026—2027 梯子推荐知识百科</text>
+  <text x="96" y="362" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="30" fill="#62615D">排行榜 · 品牌资料核验 · 客户端教程 · 网络技术科普</text>
+  <rect x="96" y="424" width="210" height="46" rx="8" fill="#F0EEE9" stroke="#E9E6E0"/>
+  <text x="201" y="455" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#333333">方法透明 · 不编造数据</text>
+  <rect x="326" y="424" width="188" height="46" rx="8" fill="#F4F0E8" stroke="#E8E5DF"/>
+  <text x="420" y="455" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#927D60">持续维护资料库</text>
+  <line x1="96" y1="516" x2="1104" y2="516" stroke="#E9E6E0" stroke-width="2"/>
+  <text x="96" y="556" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" fill="#927D60">让每一次梯子选择，都有清晰的依据。</text>
+</svg>
