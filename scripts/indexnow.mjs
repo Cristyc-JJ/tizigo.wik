@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const HOST = 'tizigo.wiki'
-const KEY = (process.env.INDEXNOW_KEY || '2d9184e2b52f4fcfa82afbfb05ee5e8f').trim()
+const KEY = (process.env.INDEXNOW_KEY || '507a120949a445af8427b5864bfb33f3').trim()
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`
 const DIST_DIR = path.resolve('docs/.vitepress/dist')
 const SITEMAP_PATH = path.join(DIST_DIR, 'sitemap.xml')
