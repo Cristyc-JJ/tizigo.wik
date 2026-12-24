@@ -1,12 +1,17 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { providers } from '../../../data/providers'
+import { providers, pickProviderUrl } from '../../../data/providers'
 
 const props = defineProps<{
   slug: string
 }>()
 
 const item = computed(() => providers.find((p) => p.slug === props.slug))
+
+function onOfficialClick(e: MouseEvent) {
+  const el = e.currentTarget as HTMLAnchorElement | null
+  if (el && item.value) el.href = pickProviderUrl(item.value)
+}
 </script>
 
 <template>
@@ -35,6 +40,8 @@ const item = computed(() => providers.find((p) => p.slug === props.slug))
           target="_blank"
           rel="sponsored noopener noreferrer"
           class="tz-btn tz-btn-primary"
+          @click="onOfficialClick"
+          @auxclick="onOfficialClick"
         >
           前往 {{ item.name }} 官网 ↗
         </a>

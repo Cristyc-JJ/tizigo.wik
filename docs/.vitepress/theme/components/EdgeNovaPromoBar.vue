@@ -1,7 +1,12 @@
 <script setup lang="ts">
-import { providers } from '../../../data/providers'
+import { providers, pickProviderUrl } from '../../../data/providers'
 
 const brand = providers.find((p) => p.isPrimary)!
+
+function onOfficialClick(e: MouseEvent) {
+  const el = e.currentTarget as HTMLAnchorElement | null
+  if (el) el.href = pickProviderUrl(brand)
+}
 </script>
 
 <template>
@@ -53,6 +58,8 @@ const brand = providers.find((p) => p.isPrimary)!
         target="_blank"
         rel="sponsored noopener noreferrer"
         class="tz-btn tz-btn-primary"
+        @click="onOfficialClick"
+        @auxclick="onOfficialClick"
       >
         直达边缘节点官网 ↗
       </a>

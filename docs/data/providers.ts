@@ -34,6 +34,7 @@ export interface ProviderArchive {
   sourceNote: string
   lastChecked: string
   officialUrl: string
+  officialUrls?: string[]
   isSponsored: boolean
   plans: ProviderPlan[]
   pros: string[]
@@ -68,7 +69,12 @@ export const providers: ProviderArchive[] = [
     scoreNote: '站内主推收录（含推广合作）',
     sourceNote: '站长自有站群公开资料（fanqiangjichang.cc / jichangssr.vip）及最新套餐补充',
     lastChecked: '2026-12-20',
-    officialUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    officialUrl: 'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    officialUrls: [
+      'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9'
+    ],
     isSponsored: true,
     plans: [
       { name: '限时体验月付', billing: '月付', price: '¥15/月', traffic: '体验配额（以官网结算页为准）', multiplierNote: '低门槛真实月付试水首选' },
@@ -454,3 +460,11 @@ export const verifiedCriteria = [
   { key: '客户端兼容', desc: '确认订阅是否支持 Mihomo / Clash Verge Rev、sing-box 或 Shadowrocket。' },
   { key: '披露透明', desc: '所有推广注册链接统一使用 rel="sponsored noopener noreferrer" 并显式标注。' }
 ]
+
+export function pickProviderUrl(provider: ProviderArchive): string {
+  const urls = provider.officialUrls
+  if (urls && urls.length > 0) {
+    return urls[Math.floor(Math.random() * urls.length)]
+  }
+  return provider.officialUrl
+}

@@ -1,6 +1,11 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
-import { providers } from '../../../data/providers'
+import { providers, pickProviderUrl, type ProviderArchive } from '../../../data/providers'
+
+function onOfficialClick(e: MouseEvent, p: ProviderArchive) {
+  const el = e.currentTarget as HTMLAnchorElement | null
+  if (el) el.href = pickProviderUrl(p)
+}
 
 const props = defineProps<{
   defaultCategory?: string
@@ -84,6 +89,8 @@ const filtered = computed(() => {
                   rel="sponsored noopener noreferrer"
                   class="tz-go-btn"
                   :class="{ primary: p.isPrimary }"
+                  @click="(e) => onOfficialClick(e, p)"
+                  @auxclick="(e) => onOfficialClick(e, p)"
                 >
                   前往官网 ↗
                 </a>

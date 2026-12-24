@@ -5,9 +5,14 @@ import { revisions } from '../../../data/revisions'
 import { clients } from '../../../data/clients'
 import { aiTools } from '../../../data/ai-tools'
 
-import { providers } from '../../../data/providers'
+import { providers, pickProviderUrl } from '../../../data/providers'
 
 const primaryBrand = providers.find((p) => p.isPrimary)!
+
+function onPrimaryClick(e: MouseEvent) {
+  const el = e.currentTarget as HTMLAnchorElement | null
+  if (el) el.href = pickProviderUrl(primaryBrand)
+}
 
 const budgetTiers = [
   { range: '入门轻度（约 ¥6–¥12/月）', fit: '查资料、邮件、备用订阅', check: '警惕仅限年付的折算低价与高倍率节点', link: '/guide/budget/' },
@@ -122,7 +127,7 @@ const homeFaq = [
               </div>
             </div>
             <div class="tz-hero-actions">
-              <a class="tz-btn tz-btn-primary" :href="primaryBrand.officialUrl" target="_blank" rel="sponsored noopener noreferrer">直达边缘节点官网 ↗</a>
+              <a class="tz-btn tz-btn-primary" :href="primaryBrand.officialUrl" target="_blank" rel="sponsored noopener noreferrer" @click="onPrimaryClick" @auxclick="onPrimaryClick">直达边缘节点官网 ↗</a>
               <a class="tz-btn tz-btn-secondary" :href="`/reviews/${primaryBrand.slug}.html`">查看完整评测</a>
               <a class="tz-btn tz-btn-secondary" href="/ranking/">12 家横向对比</a>
             </div>
